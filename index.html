@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<meta name="robots" content="noindex, nofollow" />
+<title>나은찡 방학 EBS</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="theme-color" content="#F6F3FF" />
+<meta name="description" content="나은찡이 방학 동안 가볍게 보는 EBS 무료 교양·문학 클립과 예비 중2 무료 강좌를 한곳에 모은 페이지" />
+<meta name="apple-mobile-web-app-capable" content="yes" />
+<meta name="mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-status-bar-style" content="default" />
+<meta name="apple-mobile-web-app-title" content="나은찡 방학 EBS" />
+<meta name="format-detection" content="telephone=no" />
+<link rel="manifest" href="manifest.webmanifest" />
+<link rel="icon" href="icon.svg" type="image/svg+xml" />
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<div class="app">
+
+  <header class="top">
+    <div class="brand">
+      <img class="brand-icon" src="icon.svg" width="42" height="42" alt="" />
+      <div class="brand-text">
+        <h1 class="brand-title">나은찡 방학 EBS</h1>
+        <p class="brand-sub" id="today-text">오늘</p>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ================= 오늘 요약 ================= -->
+    <section class="summary" aria-labelledby="summary-title">
+      <div class="summary-deco" aria-hidden="true"></div>
+      <div class="summary-head">
+        <div class="summary-left">
+          <p class="summary-date" id="summary-date">오늘</p>
+          <h2 class="summary-title" id="summary-title">오늘 본 편</h2>
+          <p class="summary-count" aria-live="polite"><strong id="done-count">0</strong><span class="slash">/</span><span class="total" id="total-count">6</span></p>
+        </div>
+        <a class="login-btn" href="https://sso.ebs.co.kr/auth/login" target="_blank" rel="noopener noreferrer" aria-label="EBS 로그인 (새 창에서 열기)">EBS 로그인<span class="arr" aria-hidden="true">↗</span></a>
+      </div>
+      <p class="summary-line">하루 1편 가볍게 보고 개념 잡기</p>
+      <div class="summary-dots" id="summary-dots" aria-hidden="true"></div>
+    </section>
+
+    <!-- ================= 가볍게 보는 교양·문학 ================= -->
+    <section class="section" aria-labelledby="sec-culture-title">
+      <div class="section-head">
+        <h2 class="section-title" id="sec-culture-title"><span class="section-emoji" aria-hidden="true">📺</span>가볍게 보는 교양·문학</h2>
+        <span class="section-note">4개</span>
+      </div>
+
+      <div class="cards">
+
+        <article class="program tone-lav" data-id="jisike">
+          <div class="program-top">
+            <span class="program-icon" aria-hidden="true">💡</span>
+            <div class="program-text">
+              <h3 class="program-title">지식채널e</h3>
+              <p class="program-desc">사회·과학·인문 5분 클립</p>
+            </div>
+          </div>
+          <div class="program-bottom">
+            <label class="done-toggle">
+              <input class="done-input" type="checkbox" data-id="jisike" aria-label="지식채널e 오늘 봤어요" />
+              <span class="done-box" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5 10 17.5 19 7.5" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+              <span class="done-label">오늘 봤어요</span>
+            </label>
+            <span class="watch-count" id="count-jisike">누적 0회</span>
+            <a class="watch-link" href="https://home.ebs.co.kr/jisike/replayListNew" target="_blank" rel="noopener noreferrer">EBS에서 보기<span class="arr" aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+
+        <article class="program tone-peach" data-id="historye">
+          <div class="program-top">
+            <span class="program-icon" aria-hidden="true">🏛️</span>
+            <div class="program-text">
+              <h3 class="program-title">역사채널e</h3>
+              <p class="program-desc">한국사·근현대사 5분 클립</p>
+            </div>
+          </div>
+          <div class="program-bottom">
+            <label class="done-toggle">
+              <input class="done-input" type="checkbox" data-id="historye" aria-label="역사채널e 오늘 봤어요" />
+              <span class="done-box" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5 10 17.5 19 7.5" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+              <span class="done-label">오늘 봤어요</span>
+            </label>
+            <span class="watch-count" id="count-historye">누적 0회</span>
+            <a class="watch-link" href="https://home.ebs.co.kr/historye/main" target="_blank" rel="noopener noreferrer">EBS에서 보기<span class="arr" aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+
+        <article class="program tone-mint" data-id="docuprime">
+          <div class="program-top">
+            <span class="program-icon" aria-hidden="true">🎬</span>
+            <div class="program-text">
+              <h3 class="program-title">다큐프라임</h3>
+              <p class="program-desc">AI 사피엔스 · 생각의 멸종 · 공부불안 등</p>
+            </div>
+          </div>
+          <div class="program-bottom">
+            <label class="done-toggle">
+              <input class="done-input" type="checkbox" data-id="docuprime" aria-label="다큐프라임 오늘 봤어요" />
+              <span class="done-box" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5 10 17.5 19 7.5" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+              <span class="done-label">오늘 봤어요</span>
+            </label>
+            <span class="watch-count" id="count-docuprime">누적 0회</span>
+            <a class="watch-link" href="https://docuprime.ebs.co.kr/docuprime/newReplay?courseId=BP0PAPB0000000005" target="_blank" rel="noopener noreferrer">EBS에서 보기<span class="arr" aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+
+        <article class="program tone-pink" data-id="ai-munhagwan">
+          <div class="program-top">
+            <span class="program-icon" aria-hidden="true">📖</span>
+            <div class="program-text">
+              <h3 class="program-title">EBS AI 문학관</h3>
+              <p class="program-desc">동백꽃 · 메밀꽃 필 무렵 등 단편문학 13편</p>
+            </div>
+          </div>
+          <div class="program-bottom">
+            <label class="done-toggle">
+              <input class="done-input" type="checkbox" data-id="ai-munhagwan" aria-label="EBS AI 문학관 오늘 봤어요" />
+              <span class="done-box" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5 10 17.5 19 7.5" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+              <span class="done-label">오늘 봤어요</span>
+            </label>
+            <span class="watch-count" id="count-ai-munhagwan">누적 0회</span>
+            <a class="watch-link" href="https://www.ebs.co.kr/search?autoChk=Y&amp;channel=&amp;clipClass=ALL&amp;collection=again&amp;query=EBS+AI+%EB%AC%B8%ED%95%99%EA%B4%80" target="_blank" rel="noopener noreferrer">EBS에서 보기<span class="arr" aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ================= 예비 중2 무료 강좌 ================= -->
+    <section class="section" aria-labelledby="sec-middle-title">
+      <div class="section-head">
+        <h2 class="section-title" id="sec-middle-title"><span class="section-emoji" aria-hidden="true">📚</span>예비 중2 무료 강좌</h2>
+        <span class="section-note note-mint">EBS 중학 뉴런 · 0원</span>
+      </div>
+
+      <div class="cards">
+
+        <article class="program tone-blue" data-id="nureon-kor2">
+          <div class="program-top">
+            <span class="program-icon" aria-hidden="true">✏️</span>
+            <div class="program-text">
+              <h3 class="program-title">EBS 중학 뉴런 국어2 (개념책)</h3>
+              <p class="program-desc">중2 문학·문법 무료 70강</p>
+            </div>
+            <span class="free-tag" aria-label="무료 강좌">0원</span>
+          </div>
+          <div class="program-bottom">
+            <label class="done-toggle">
+              <input class="done-input" type="checkbox" data-id="nureon-kor2" aria-label="EBS 중학 뉴런 국어2 오늘 봤어요" />
+              <span class="done-box" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5 10 17.5 19 7.5" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+              <span class="done-label">오늘 봤어요</span>
+            </label>
+            <span class="watch-count" id="count-nureon-kor2">누적 0회</span>
+            <a class="watch-link" href="https://mid.ebs.co.kr/course/view?courseId=100007169" target="_blank" rel="noopener noreferrer">EBS에서 보기<span class="arr" aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+
+        <article class="program tone-teal" data-id="nureon-sci2">
+          <div class="program-top">
+            <span class="program-icon" aria-hidden="true">🔬</span>
+            <div class="program-text">
+              <h3 class="program-title">EBS 중학 뉴런 과학2 (개념책)</h3>
+              <p class="program-desc">중2 과학 개념 무료 70강</p>
+            </div>
+            <span class="free-tag" aria-label="무료 강좌">0원</span>
+          </div>
+          <div class="program-bottom">
+            <label class="done-toggle">
+              <input class="done-input" type="checkbox" data-id="nureon-sci2" aria-label="EBS 중학 뉴런 과학2 오늘 봤어요" />
+              <span class="done-box" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5 10 17.5 19 7.5" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+              <span class="done-label">오늘 봤어요</span>
+            </label>
+            <span class="watch-count" id="count-nureon-sci2">누적 0회</span>
+            <a class="watch-link" href="https://mid.ebs.co.kr/course/view?courseId=100007177" target="_blank" rel="noopener noreferrer">EBS에서 보기<span class="arr" aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="foot">
+    <p>모든 클립·강좌는 EBS 공식 사이트에서 열려요</p>
+    <p>오늘 본 기록과 누적 횟수는 이 기기에만 저장돼요</p>
+  </footer>
+
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="app.js"></script>
+</body>
+</html>
